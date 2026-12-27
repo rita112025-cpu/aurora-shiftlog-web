@@ -38,13 +38,13 @@ export function getSystemBlockColor(type: string): string {
 }
 
 export const DEFAULT_PROJECTS: Project[] = [
-  { code: 'TWN-GTS-XDL-SI-001', name: '高雄捷運 SCADA 整合', client: '高捷公司' },
-  { code: 'TWN-GTS-XDL-SI-002', name: '桃園水務監控系統', client: '桃園市政府' },
-  { code: 'TWN-GTS-XDL-SI-003', name: '台中智慧建築 BMS', client: '台中科技園區' },
-  { code: 'TWN-GTS-XDL-SI-004', name: '新竹半導體廠務監控', client: '台積電' },
-  { code: 'TWN-GTS-XDL-SI-005', name: '台北污水處理廠 SCADA', client: '北市府水利局' },
-  { code: 'TWN-GTS-XDL-REV-001', name: '機電 BIM 建模', client: '中興工程' },
-  { code: 'TWN-GTS-XDL-AI-001', name: 'AI 預測維護平台', client: '內部研發' },
+  { code: 'DEMO-001', name: '範例專案 A', client: '範例客戶 A' },
+  { code: 'DEMO-002', name: '範例專案 B', client: '範例客戶 B' },
+  { code: 'DEMO-003', name: '範例專案 C', client: '範例客戶 C' },
+  { code: 'DEMO-004', name: '範例專案 D', client: '範例客戶 D' },
+  { code: 'DEMO-005', name: '範例專案 E', client: '範例客戶 E' },
+  { code: 'DEMO-006', name: '範例專案 F', client: '範例客戶 F' },
+  { code: 'DEMO-007', name: '範例專案 G', client: '範例客戶 G' },
 ];
 
 /**

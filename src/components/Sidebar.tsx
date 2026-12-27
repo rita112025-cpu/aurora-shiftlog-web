@@ -119,7 +119,7 @@ export default function Sidebar({ projects, selectedProject, onSelectProject, on
           <div className="space-y-2 animate-fade-in">
             <input
               type="text"
-              placeholder="TWN-GTS-XDL-SI-XXX"
+              placeholder="DEMO-XXX"
               value={newCode}
               onChange={e => setNewCode(e.target.value)}
               className="w-full px-3 py-1.5 bg-aurora-bg border border-aurora-border rounded text-[11px] font-mono text-aurora-text placeholder:text-aurora-muted/40 focus:outline-none focus:border-aurora-accent/50"
